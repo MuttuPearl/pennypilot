@@ -64,4 +64,3 @@ Public application URL: <https://pennypilot-expense-tracker.alexie-mello-8341.ch
 ## Privacy and storage
 
 PennyPilot does not collect bank details or send expense records to a server. Data is stored under versioned keys in the current browser's local storage. Clearing site data removes the saved expenses and budget.
-
