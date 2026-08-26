@@ -59,7 +59,7 @@ GitHub repository URL: <https://github.com/MuttuPearl/pennypilot>
 
 ## Live application
 
-Public application URL: <https://pennypilot-expense-tracker.alexie-mello-8341.chatgpt.site>
+Public application URL: <https://pennypilot-expense-tracker-2026.vercel.app>
 
 ## Privacy and storage
 
