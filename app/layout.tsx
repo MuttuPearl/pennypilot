@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://pennypilot-expense-tracker.alexie-mello-8341.chatgpt.site'),
+  metadataBase: new URL('https://pennypilot-expense-tracker-2026.vercel.app'),
   title: 'PennyPilot — Personal Expense Tracker',
   description: 'Track everyday spending, understand your habits, and stay on budget with a private expense tracker.',
   openGraph: {
